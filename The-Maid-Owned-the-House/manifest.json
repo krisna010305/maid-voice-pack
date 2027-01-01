@@ -1,0 +1,290 @@
+[
+  {
+    "episode": 1,
+    "line": 1,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-1/01-narrator.mp3",
+    "text": "She threw wine on her dress, in front of everyone. The glass shattered. Red wine dripped down Elena's white dress while twenty guests watched in silence.",
+    "duration_sec": 10.96
+  },
+  {
+    "episode": 1,
+    "line": 2,
+    "speaker": "Victoria",
+    "voice_id": "avocado_v2:Karen",
+    "file": "episode-1/02-victoria.mp3",
+    "text": "Clean it again, Elena. That is what you are good at.",
+    "duration_sec": 3.76
+  },
+  {
+    "episode": 1,
+    "line": 3,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-1/03-narrator.mp3",
+    "text": "Claire laughed. Daniel, her own husband, looked at the floor and said nothing. So Elena knelt down, in her ruined dress, and cleaned the marble floor like a maid in her own marriage. But under the cabinet, her hand touched something cold. An old brass key. And behind it, a photograph covered in dust. Her mother, young and smiling, standing in this very house.",
+    "duration_sec": 26.0
+  },
+  {
+    "episode": 1,
+    "line": 4,
+    "speaker": "Elena",
+    "voice_id": "avocado_v2:Lily",
+    "file": "episode-1/04-elena.mp3",
+    "text": "Mother... why are you in this house?",
+    "duration_sec": 3.2
+  },
+  {
+    "episode": 1,
+    "line": 5,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-1/05-narrator.mp3",
+    "text": "Elena turned the photograph over. Four words were written in faded ink. This house was yours. Why did nobody ever tell her? And what door did that key open?",
+    "duration_sec": 11.68
+  },
+  {
+    "episode": 2,
+    "line": 1,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-2/01-narrator.mp3",
+    "text": "Why is this room always locked? For three years, Elena had cleaned every corner of that mansion, except one door at the end of the hall.",
+    "duration_sec": 8.44
+  },
+  {
+    "episode": 2,
+    "line": 2,
+    "speaker": "Victoria",
+    "voice_id": "avocado_v2:Karen",
+    "file": "episode-2/02-victoria.mp3",
+    "text": "It is storage. Stay away from it.",
+    "duration_sec": 3.04
+  },
+  {
+    "episode": 2,
+    "line": 3,
+    "speaker": "Claire",
+    "voice_id": "avocado_v2:rumi",
+    "file": "episode-2/03-claire.mp3",
+    "text": "It is none of your business.",
+    "duration_sec": 2.64
+  },
+  {
+    "episode": 2,
+    "line": 4,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-2/04-narrator.mp3",
+    "text": "That night, Elena waited until the house was silent. The brass key turned like it had been waiting for her. Inside was a small desk, a chair, a ribbon, and letters tied with string. Her mother's desk. Her mother's handwriting. And on top, an envelope with one name.",
+    "duration_sec": 19.28
+  },
+  {
+    "episode": 2,
+    "line": 5,
+    "speaker": "Elena",
+    "voice_id": "avocado_v2:Lily",
+    "file": "episode-2/05-elena.mp3",
+    "text": "Elena. This is for me.",
+    "duration_sec": 2.4
+  },
+  {
+    "episode": 2,
+    "line": 6,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-2/06-narrator.mp3",
+    "text": "Her hands were shaking as she opened it. Then the light turned on. Claire stood in the doorway, phone in her hand, recording everything.",
+    "duration_sec": 8.48
+  },
+  {
+    "episode": 2,
+    "line": 7,
+    "speaker": "Claire",
+    "voice_id": "avocado_v2:rumi",
+    "file": "episode-2/07-claire.mp3",
+    "text": "Stealing from us now? Tomorrow morning, you are out of this house.",
+    "duration_sec": 4.48
+  },
+  {
+    "episode": 2,
+    "line": 8,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-2/08-narrator.mp3",
+    "text": "But Claire was too late. Elena had already read the first line.",
+    "duration_sec": 4.32
+  },
+  {
+    "episode": 3,
+    "line": 1,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-3/01-narrator.mp3",
+    "text": "Sign it, or lose everything. The next morning, Victoria pushed divorce papers across the breakfast table.",
+    "duration_sec": 6.44
+  },
+  {
+    "episode": 3,
+    "line": 2,
+    "speaker": "Victoria",
+    "voice_id": "avocado_v2:Karen",
+    "file": "episode-3/02-victoria.mp3",
+    "text": "You came with nothing. You will leave with nothing.",
+    "duration_sec": 3.88
+  },
+  {
+    "episode": 3,
+    "line": 3,
+    "speaker": "Claire",
+    "voice_id": "avocado_v2:rumi",
+    "file": "episode-3/03-claire.mp3",
+    "text": "I have the video. Sign, or everyone sees the thief.",
+    "duration_sec": 3.88
+  },
+  {
+    "episode": 3,
+    "line": 4,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-3/04-narrator.mp3",
+    "text": "Daniel sat beside his mother, silent, while his wife was being thrown away. Elena picked up the pen. Her hand did not shake. Then she put the pen down.",
+    "duration_sec": 10.4
+  },
+  {
+    "episode": 3,
+    "line": 5,
+    "speaker": "Elena",
+    "voice_id": "avocado_v2:Lily",
+    "file": "episode-3/05-elena.mp3",
+    "text": "One phone call.",
+    "duration_sec": 1.32
+  },
+  {
+    "episode": 3,
+    "line": 6,
+    "speaker": "Victoria",
+    "voice_id": "avocado_v2:Karen",
+    "file": "episode-3/06-victoria.mp3",
+    "text": "Call whoever you want. Nobody in this city will save you.",
+    "duration_sec": 4.08
+  },
+  {
+    "episode": 3,
+    "line": 7,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-3/07-narrator.mp3",
+    "text": "Elena dialed the number written inside her mother's envelope. It rang once. Twice. Then an old man's voice answered, calm and certain.",
+    "duration_sec": 9.56
+  },
+  {
+    "episode": 3,
+    "line": 8,
+    "speaker": "Reed",
+    "voice_id": "avocado_v2:TruthTeller",
+    "file": "episode-3/08-reed.mp3",
+    "text": "Mrs. Elena? I have waited twenty years for this call. Shall I bring the deed?",
+    "duration_sec": 6.04
+  },
+  {
+    "episode": 4,
+    "line": 1,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-4/01-narrator.mp3",
+    "text": "The lawyer knew her name. Mr. Reed walked into the mansion with a black folder and looked at Elena like she was the only person in the room.",
+    "duration_sec": 8.36
+  },
+  {
+    "episode": 4,
+    "line": 2,
+    "speaker": "Victoria",
+    "voice_id": "avocado_v2:Karen",
+    "file": "episode-4/02-victoria.mp3",
+    "text": "Is this your rescue? An old man with papers?",
+    "duration_sec": 3.52
+  },
+  {
+    "episode": 4,
+    "line": 3,
+    "speaker": "Reed",
+    "voice_id": "avocado_v2:TruthTeller",
+    "file": "episode-4/03-reed.mp3",
+    "text": "This house, the land, the building, everything inside these walls, is registered to one legal owner. Elena.",
+    "duration_sec": 8.32
+  },
+  {
+    "episode": 4,
+    "line": 4,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-4/04-narrator.mp3",
+    "text": "The room went completely silent. Daniel stood up so fast his chair fell.",
+    "duration_sec": 4.88
+  },
+  {
+    "episode": 4,
+    "line": 5,
+    "speaker": "Daniel",
+    "voice_id": "avocado_v2:ronan",
+    "file": "episode-4/05-daniel.mp3",
+    "text": "That is impossible. This is our family house.",
+    "duration_sec": 3.48
+  },
+  {
+    "episode": 4,
+    "line": 6,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-4/06-narrator.mp3",
+    "text": "Victoria grabbed the copy and tore it in half, again and again. Mr. Reed did not even blink.",
+    "duration_sec": 7.0
+  },
+  {
+    "episode": 4,
+    "line": 7,
+    "speaker": "Reed",
+    "voice_id": "avocado_v2:TruthTeller",
+    "file": "episode-4/07-reed.mp3",
+    "text": "Tear as many copies as you like. The original was filed twenty years ago. And Mrs. Elena, there is more. Much more.",
+    "duration_sec": 8.16
+  },
+  {
+    "episode": 5,
+    "line": 1,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-5/01-narrator.mp3",
+    "text": "Now she owns everything. Elena's mother had cleaned this house for fifteen years, saving every coin, until one day she bought it in secret, in her daughter's name. The family knew. They hid the letters, they hid the truth, and they lived in Elena's house while treating her like a maid. That afternoon, Victoria and Claire packed their bags in silence. Daniel stood at the door with tears in his eyes.",
+    "duration_sec": 24.56
+  },
+  {
+    "episode": 5,
+    "line": 2,
+    "speaker": "Daniel",
+    "voice_id": "avocado_v2:ronan",
+    "file": "episode-5/02-daniel.mp3",
+    "text": "Elena, please. I did not know.",
+    "duration_sec": 2.84
+  },
+  {
+    "episode": 5,
+    "line": 3,
+    "speaker": "Elena",
+    "voice_id": "avocado_v2:Lily",
+    "file": "episode-5/03-elena.mp3",
+    "text": "You did not know about the house. But you watched everything else.",
+    "duration_sec": 4.2
+  },
+  {
+    "episode": 5,
+    "line": 4,
+    "speaker": "Narrator",
+    "voice_id": "avocado_v2:MAI_01",
+    "file": "episode-5/04-narrator.mp3",
+    "text": "Then Elena hung her mother's photograph in the living room, where everyone could see it. She was never the maid. She was the owner.",
+    "duration_sec": 8.28
+  }
+]
